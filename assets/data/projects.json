@@ -1,0 +1,116 @@
+{
+  "projects": [
+    {
+      "id": "dazzify",
+      "name": "Dazzify",
+      "tagline": "Your Ultimate Event Planning Companion",
+      "shortDescription": "One-stop solution connecting event organizers with top-tier service professionals for unforgettable events.",
+      "fullDescription": "Dazzify revolutionizes event planning in Egypt by creating a seamless marketplace that connects event organizers with verified service providers including photographers, videographers, makeup artists, caterers, booths, and beauty salons. The platform eliminates the hassle of searching multiple sources and provides a unified booking experience with real-time chat, deal tracking, and flexible payment options through multiple Egyptian payment gateways.",
+      "icon": "assets/images/projects/dazzify/icon.png",
+      "images": [
+        "assets/images/projects/dazzify/1.png",
+        "assets/images/projects/dazzify/2.png",
+        "assets/images/projects/dazzify/3.png",
+        "assets/images/projects/dazzify/4.png",
+        "assets/images/projects/dazzify/5.png"
+      ],
+      "techStack": [
+        {
+          "name": "Flutter",
+          "icon": "flutter",
+          "color": "#02569B"
+        },
+        {
+          "name": "Bloc & Cubit",
+          "icon": "bloc",
+          "color": "#00D4FF"
+        },
+        {
+          "name": "REST APIs",
+          "icon": "api",
+          "color": "#FF6C37"
+        },
+        {
+          "name": "Firebase FCM",
+          "icon": "firebase",
+          "color": "#FFCA28"
+        },
+        {
+          "name": "WebSocket",
+          "icon": "websocket",
+          "color": "#010101"
+        },
+        {
+          "name": "Hive Database",
+          "icon": "database",
+          "color": "#FFA000"
+        },
+        {
+          "name": "Google Maps",
+          "icon": "maps",
+          "color": "#4285F4"
+        },
+        {
+          "name": "Crashlytics",
+          "icon": "crash",
+          "color": "#F57C00"
+        }
+      ],
+      "platforms": ["Android", "iOS"],
+      "year": "2025",
+      "duration": "9 months",
+      "category": "Event Planning & Marketplace",
+      "challenges": [
+        {
+          "title": "UX Complexity Challenge",
+          "problem": "Creating an intuitive interface for a dual-sided marketplace (service seekers and providers) with multiple service categories, booking flows, and payment options proved challenging. Users were getting confused with too many options and complex navigation paths.",
+          "solution": "Conducted extensive user research and iterative design sprints. Redesigned the UI/UX multiple times based on user feedback, simplifying navigation with category-based discovery, clear service cards, and a streamlined booking process. Implemented progressive disclosure to avoid overwhelming users with information. Used visual hierarchy and intuitive icons to guide users through each step.",
+          "impact": "Achieved a 5.0 rating from users consistently praising the app's ease of use and intuitive flow. User testing showed a 60% reduction in time-to-book compared to the initial design."
+        },
+        {
+          "title": "Real-Time Communication at Scale",
+          "problem": "Users needed to negotiate deals and communicate with multiple providers simultaneously in real-time. Initial implementation with polling was inefficient and caused high server load with delayed messages.",
+          "solution": "Implemented WebSocket-based real-time chat architecture with message persistence using Hive local database. Added Firebase Cloud Messaging (FCM) for push notifications to ensure users never miss important messages even when the app is in the background. Implemented smart reconnection logic and message queue for offline scenarios.",
+          "impact": "Seamless communication experience with instant message delivery (<100ms latency). Push notifications increased user engagement by 45% and reduced missed conversations by 80%."
+        },
+        {
+          "title": "Performance & Offline Support",
+          "problem": "Users in Egypt often face unstable internet connections and varying network speeds. The app needed to remain functional and provide a smooth experience even with poor connectivity.",
+          "solution": "Leveraged Hive for aggressive local caching of browsed services, chat history, favorite providers, and user preferences. Implemented smart sync mechanism that queues actions when offline and syncs intelligently when connection is restored. Used progressive image loading and lazy loading for lists to improve perceived performance.",
+          "impact": "App remains functional during connectivity issues, providing smooth browsing and message viewing. Reduced data usage by 40% through efficient caching. Users can browse previously viewed content offline seamlessly."
+        }
+      ],
+      "features": [
+        "🔍 Browse service providers by category (Photographers, Catering, Beauty, Booths, etc.)",
+        "📸 Rich photo and video portfolios with engaging reels showcase",
+        "💬 Real-time chat powered by WebSocket for instant communication",
+        "📍 Location-based provider discovery using Google Maps integration",
+        "💳 Flexible payment options (Visa, Vodafone Cash, Orange Money, Valü, Contact, Sympl)",
+        "📊 Deal tracking system to monitor booking progress step-by-step",
+        "⭐ Comprehensive rating and review system for quality assurance",
+        "🔔 Smart push notifications via Firebase Cloud Messaging",
+        "🎬 Service discovery through short, engaging video reels",
+        "🎨 Beautiful animations and smooth transitions throughout the app",
+        "🌙 Modern UI with stunning purple-blue gradient theme",
+        "💾 Offline support with local caching using Hive",
+        "🔥 Crash reporting and analytics with Firebase Crashlytics",
+        "🔒 Secure authentication and data protection"
+      ],
+      "metrics": {
+        "downloads": "100",
+        "rating": "5.0",
+        "reviews": "10",
+        "platforms": 2
+      },
+      "links": {
+        "playStore": "https://play.google.com/store/search?q=Dazzify&c=apps&gl=eg",
+        "appStore": "https://apps.apple.com/eg/app/dazzify/id6670177355",
+        "github": null,
+        "website": null
+      },
+      "priority": 1,
+      "featured": true,
+      "status": "Live"
+    }
+  ]
+}
